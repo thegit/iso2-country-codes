@@ -20,7 +20,8 @@
      "code": "AFN",
      "name": "afghani"
     }
-   ]
+   ],
+   "flag": "🇦🇫"
   },
   {
    "a2": "AL",
@@ -40,7 +41,8 @@
      "code": "ALL",
      "name": "Albanian lek"
     }
-   ]
+   ],
+   "flag": "🇦🇱"
   },
   {
    "a2": "DZ",
@@ -60,7 +62,8 @@
      "code": "DZD",
      "name": "Algerian dinar"
     }
-   ]
+   ],
+   "flag": "🇩🇿"
   },
   {
    "a2": "AS",
@@ -80,7 +83,8 @@
      "code": "USD",
      "name": "United States dollar"
     }
-   ]
+   ],
+   "flag": "🇦🇸"
   },
   {
    "a2": "AD",
@@ -100,7 +104,8 @@
      "code": "EUR",
      "name": "euro"
     }
-   ]
+   ],
+   "flag": "🇦🇩"
   },
   {
    "a2": "AO",
@@ -120,7 +125,8 @@
      "code": "AOA",
      "name": "kwanza"
     }
-   ]
+   ],
+   "flag": "🇦🇴"
   },
   {
    "a2": "AI",
@@ -140,7 +146,8 @@
      "code": "XCD",
      "name": "Eastern Caribbean dollar"
     }
-   ]
+   ],
+   "flag": "🇦🇮"
   },
   {
    "a2": "AQ",
@@ -153,7 +160,8 @@
     "+672"
    ],
    "tld": [],
-   "currencies": []
+   "currencies": [],
+   "flag": "🇦🇶"
   },
   {
    "a2": "AG",
@@ -173,7 +181,8 @@
      "code": "XCD",
      "name": "Eastern Caribbean dollar"
     }
-   ]
+   ],
+   "flag": "🇦🇬"
   },
   {
    "a2": "AR",
@@ -193,7 +202,8 @@
      "code": "ARS",
      "name": "Argentine convertible peso"
     }
-   ]
+   ],
+   "flag": "🇦🇷"
   },
   {
    "a2": "AM",
@@ -214,7 +224,8 @@
      "code": "AMD",
      "name": "Armenian dram"
     }
-   ]
+   ],
+   "flag": "🇦🇲"
   },
   {
    "a2": "AW",
@@ -234,7 +245,8 @@
      "code": "AWG",
      "name": "Aruban florin"
     }
-   ]
+   ],
+   "flag": "🇦🇼"
   },
   {
    "a2": "AU",
@@ -254,7 +266,8 @@
      "code": "AUD",
      "name": "Australian dollar"
     }
-   ]
+   ],
+   "flag": "🇦🇺"
   },
   {
    "a2": "AT",
@@ -274,7 +287,8 @@
      "code": "EUR",
      "name": "euro"
     }
-   ]
+   ],
+   "flag": "🇦🇹"
   },
   {
    "a2": "AZ",
@@ -294,7 +308,8 @@
      "code": "AZN",
      "name": "Azerbaijani manat"
     }
-   ]
+   ],
+   "flag": "🇦🇿"
   },
   {
    "a2": "BH",
@@ -314,7 +329,8 @@
      "code": "BHD",
      "name": "Bahraini dinar"
     }
-   ]
+   ],
+   "flag": "🇧🇭"
   },
   {
    "a2": "BD",
@@ -335,7 +351,8 @@
      "code": "BDT",
      "name": "Bangladeshi taka"
     }
-   ]
+   ],
+   "flag": "🇧🇩"
   },
   {
    "a2": "BB",
@@ -355,7 +372,8 @@
      "code": "BBD",
      "name": "Barbadian dollar"
     }
-   ]
+   ],
+   "flag": "🇧🇧"
   },
   {
    "a2": "BY",
@@ -376,7 +394,8 @@
      "code": "BYN",
      "name": "Belarusian ruble"
     }
-   ]
+   ],
+   "flag": "🇧🇾"
   },
   {
    "a2": "BE",
@@ -396,7 +415,8 @@
      "code": "EUR",
      "name": "euro"
     }
-   ]
+   ],
+   "flag": "🇧🇪"
   },
   {
    "a2": "BZ",
@@ -416,7 +436,8 @@
      "code": "BZD",
      "name": "Belize dollar"
     }
-   ]
+   ],
+   "flag": "🇧🇿"
   },
   {
    "a2": "BJ",
@@ -436,7 +457,8 @@
      "code": "XOF",
      "name": "West African CFA franc"
     }
-   ]
+   ],
+   "flag": "🇧🇯"
   },
   {
    "a2": "BM",
@@ -456,7 +478,8 @@
      "code": "BMD",
      "name": "Bermudian dollar"
     }
-   ]
+   ],
+   "flag": "🇧🇲"
   },
   {
    "a2": "BT",
@@ -476,7 +499,8 @@
      "code": "BTN",
      "name": "ngultrum"
     }
-   ]
+   ],
+   "flag": "🇧🇹"
   },
   {
    "a2": "BO",
@@ -496,7 +520,8 @@
      "code": "BOB",
      "name": "boliviano"
     }
-   ]
+   ],
+   "flag": "🇧🇴"
   },
   {
    "a2": "BA",
@@ -516,7 +541,8 @@
      "code": "BAM",
      "name": "convertible mark"
     }
-   ]
+   ],
+   "flag": "🇧🇦"
   },
   {
    "a2": "BW",
@@ -536,7 +562,8 @@
      "code": "BWP",
      "name": "Botswana pula"
     }
-   ]
+   ],
+   "flag": "🇧🇼"
   },
   {
    "a2": "BV",
@@ -549,7 +576,8 @@
    "tld": [
     ".bv"
    ],
-   "currencies": []
+   "currencies": [],
+   "flag": "🇧🇻"
   },
   {
    "a2": "BR",
@@ -569,7 +597,8 @@
      "code": "BRL",
      "name": "Brazilian real"
     }
-   ]
+   ],
+   "flag": "🇧🇷"
   },
   {
    "a2": "IO",
@@ -593,7 +622,8 @@
      "code": "USD",
      "name": "United States dollar"
     }
-   ]
+   ],
+   "flag": "🇮🇴"
   },
   {
    "a2": "VG",
@@ -613,7 +643,8 @@
      "code": "USD",
      "name": "United States dollar"
     }
-   ]
+   ],
+   "flag": "🇻🇬"
   },
   {
    "a2": "BN",
@@ -633,7 +664,8 @@
      "code": "BND",
      "name": "Brunei dollar"
     }
-   ]
+   ],
+   "flag": "🇧🇳"
   },
   {
    "a2": "BG",
@@ -654,7 +686,8 @@
      "code": "EUR",
      "name": "euro"
     }
-   ]
+   ],
+   "flag": "🇧🇬"
   },
   {
    "a2": "BF",
@@ -674,7 +707,8 @@
      "code": "XOF",
      "name": "West African CFA franc"
     }
-   ]
+   ],
+   "flag": "🇧🇫"
   },
   {
    "a2": "BI",
@@ -694,7 +728,8 @@
      "code": "BIF",
      "name": "Burundian franc"
     }
-   ]
+   ],
+   "flag": "🇧🇮"
   },
   {
    "a2": "KH",
@@ -714,7 +749,8 @@
      "code": "KHR",
      "name": "riel"
     }
-   ]
+   ],
+   "flag": "🇰🇭"
   },
   {
    "a2": "CM",
@@ -734,7 +770,8 @@
      "code": "XAF",
      "name": "Central African CFA franc"
     }
-   ]
+   ],
+   "flag": "🇨🇲"
   },
   {
    "a2": "CA",
@@ -754,7 +791,8 @@
      "code": "CAD",
      "name": "Canadian dollar"
     }
-   ]
+   ],
+   "flag": "🇨🇦"
   },
   {
    "a2": "CV",
@@ -774,7 +812,8 @@
      "code": "CVE",
      "name": "Cape Verdean escudo"
     }
-   ]
+   ],
+   "flag": "🇨🇻"
   },
   {
    "a2": "BQ",
@@ -795,7 +834,8 @@
      "code": "USD",
      "name": "United States dollar"
     }
-   ]
+   ],
+   "flag": "🇧🇶"
   },
   {
    "a2": "KY",
@@ -815,7 +855,8 @@
      "code": "KYD",
      "name": "Cayman Islands dollar"
     }
-   ]
+   ],
+   "flag": "🇰🇾"
   },
   {
    "a2": "CF",
@@ -835,7 +876,8 @@
      "code": "XAF",
      "name": "Central African CFA franc"
     }
-   ]
+   ],
+   "flag": "🇨🇫"
   },
   {
    "a2": "TD",
@@ -855,7 +897,8 @@
      "code": "XAF",
      "name": "Central African CFA franc"
     }
-   ]
+   ],
+   "flag": "🇹🇩"
   },
   {
    "a2": "CL",
@@ -875,7 +918,8 @@
      "code": "CLP",
      "name": "Chilean peso"
     }
-   ]
+   ],
+   "flag": "🇨🇱"
   },
   {
    "a2": "CX",
@@ -893,7 +937,8 @@
      "code": "AUD",
      "name": "Australian dollar"
     }
-   ]
+   ],
+   "flag": "🇨🇽"
   },
   {
    "a2": "CC",
@@ -913,7 +958,8 @@
      "code": "AUD",
      "name": "Australian dollar"
     }
-   ]
+   ],
+   "flag": "🇨🇨"
   },
   {
    "a2": "CO",
@@ -933,7 +979,8 @@
      "code": "COP",
      "name": "Colombian peso"
     }
-   ]
+   ],
+   "flag": "🇨🇴"
   },
   {
    "a2": "KM",
@@ -953,7 +1000,8 @@
      "code": "KMF",
      "name": "Comorian franc"
     }
-   ]
+   ],
+   "flag": "🇰🇲"
   },
   {
    "a2": "CK",
@@ -973,7 +1021,8 @@
      "code": "NZD",
      "name": "New Zealand dollar"
     }
-   ]
+   ],
+   "flag": "🇨🇰"
   },
   {
    "a2": "CR",
@@ -993,7 +1042,8 @@
      "code": "CRC",
      "name": "Costa Rican colón"
     }
-   ]
+   ],
+   "flag": "🇨🇷"
   },
   {
    "a2": "HR",
@@ -1013,7 +1063,8 @@
      "code": "EUR",
      "name": "euro"
     }
-   ]
+   ],
+   "flag": "🇭🇷"
   },
   {
    "a2": "CU",
@@ -1033,7 +1084,8 @@
      "code": "CUP",
      "name": "Cuban peso"
     }
-   ]
+   ],
+   "flag": "🇨🇺"
   },
   {
    "a2": "CW",
@@ -1053,7 +1105,8 @@
      "code": "XCG",
      "name": "Caribbean guilder"
     }
-   ]
+   ],
+   "flag": "🇨🇼"
   },
   {
    "a2": "CY",
@@ -1073,7 +1126,8 @@
      "code": "EUR",
      "name": "euro"
     }
-   ]
+   ],
+   "flag": "🇨🇾"
   },
   {
    "a2": "CZ",
@@ -1097,7 +1151,8 @@
      "code": "CZK",
      "name": "Czech koruna"
     }
-   ]
+   ],
+   "flag": "🇨🇿"
   },
   {
    "a2": "CD",
@@ -1117,7 +1172,8 @@
      "code": "CDF",
      "name": "Congolese franc"
     }
-   ]
+   ],
+   "flag": "🇨🇩"
   },
   {
    "a2": "DK",
@@ -1137,7 +1193,8 @@
      "code": "DKK",
      "name": "Danish krone"
     }
-   ]
+   ],
+   "flag": "🇩🇰"
   },
   {
    "a2": "DJ",
@@ -1157,7 +1214,8 @@
      "code": "DJF",
      "name": "Djiboutian franc"
     }
-   ]
+   ],
+   "flag": "🇩🇯"
   },
   {
    "a2": "DM",
@@ -1177,7 +1235,8 @@
      "code": "XCD",
      "name": "Eastern Caribbean dollar"
     }
-   ]
+   ],
+   "flag": "🇩🇲"
   },
   {
    "a2": "DO",
@@ -1199,7 +1258,8 @@
      "code": "DOP",
      "name": "Dominican peso"
     }
-   ]
+   ],
+   "flag": "🇩🇴"
   },
   {
    "a2": "EC",
@@ -1219,7 +1279,8 @@
      "code": "USD",
      "name": "United States dollar"
     }
-   ]
+   ],
+   "flag": "🇪🇨"
   },
   {
    "a2": "EG",
@@ -1240,7 +1301,8 @@
      "code": "EGP",
      "name": "Egyptian pound"
     }
-   ]
+   ],
+   "flag": "🇪🇬"
   },
   {
    "a2": "SV",
@@ -1260,7 +1322,8 @@
      "code": "USD",
      "name": "United States dollar"
     }
-   ]
+   ],
+   "flag": "🇸🇻"
   },
   {
    "a2": "GQ",
@@ -1280,7 +1343,8 @@
      "code": "XAF",
      "name": "Central African CFA franc"
     }
-   ]
+   ],
+   "flag": "🇬🇶"
   },
   {
    "a2": "ER",
@@ -1300,7 +1364,8 @@
      "code": "ERN",
      "name": "nakfa"
     }
-   ]
+   ],
+   "flag": "🇪🇷"
   },
   {
    "a2": "EE",
@@ -1320,7 +1385,8 @@
      "code": "EUR",
      "name": "euro"
     }
-   ]
+   ],
+   "flag": "🇪🇪"
   },
   {
    "a2": "SZ",
@@ -1340,7 +1406,8 @@
      "code": "SZL",
      "name": "lilangeni"
     }
-   ]
+   ],
+   "flag": "🇸🇿"
   },
   {
    "a2": "ET",
@@ -1360,7 +1427,8 @@
      "code": "ETB",
      "name": "bir"
     }
-   ]
+   ],
+   "flag": "🇪🇹"
   },
   {
    "a2": "FK",
@@ -1380,7 +1448,8 @@
      "code": "FKP",
      "name": "Falkland Islands pound"
     }
-   ]
+   ],
+   "flag": "🇫🇰"
   },
   {
    "a2": "FO",
@@ -1395,7 +1464,8 @@
    "tld": [
     ".fo"
    ],
-   "currencies": []
+   "currencies": [],
+   "flag": "🇫🇴"
   },
   {
    "a2": "FM",
@@ -1415,7 +1485,8 @@
      "code": "USD",
      "name": "United States dollar"
     }
-   ]
+   ],
+   "flag": "🇫🇲"
   },
   {
    "a2": "FJ",
@@ -1435,7 +1506,8 @@
      "code": "FJD",
      "name": "Fijian dollar"
     }
-   ]
+   ],
+   "flag": "🇫🇯"
   },
   {
    "a2": "FI",
@@ -1455,7 +1527,8 @@
      "code": "EUR",
      "name": "euro"
     }
-   ]
+   ],
+   "flag": "🇫🇮"
   },
   {
    "a2": "FR",
@@ -1479,7 +1552,8 @@
      "code": "XPF",
      "name": "CFP Franc"
     }
-   ]
+   ],
+   "flag": "🇫🇷"
   },
   {
    "a2": "GF",
@@ -1499,7 +1573,8 @@
      "code": "EUR",
      "name": "euro"
     }
-   ]
+   ],
+   "flag": "🇬🇫"
   },
   {
    "a2": "PF",
@@ -1519,7 +1594,8 @@
      "code": "XPF",
      "name": "CFP Franc"
     }
-   ]
+   ],
+   "flag": "🇵🇫"
   },
   {
    "a2": "TF",
@@ -1537,7 +1613,8 @@
      "code": "EUR",
      "name": "euro"
     }
-   ]
+   ],
+   "flag": "🇹🇫"
   },
   {
    "a2": "GA",
@@ -1557,7 +1634,8 @@
      "code": "XAF",
      "name": "Central African CFA franc"
     }
-   ]
+   ],
+   "flag": "🇬🇦"
   },
   {
    "a2": "GE",
@@ -1577,7 +1655,8 @@
      "code": "GEL",
      "name": "Georgian lari"
     }
-   ]
+   ],
+   "flag": "🇬🇪"
   },
   {
    "a2": "DE",
@@ -1597,7 +1676,8 @@
      "code": "EUR",
      "name": "euro"
     }
-   ]
+   ],
+   "flag": "🇩🇪"
   },
   {
    "a2": "GH",
@@ -1617,7 +1697,8 @@
      "code": "GHS",
      "name": "Ghana cedi"
     }
-   ]
+   ],
+   "flag": "🇬🇭"
   },
   {
    "a2": "GI",
@@ -1637,7 +1718,8 @@
      "code": "GIP",
      "name": "Gibraltar pound"
     }
-   ]
+   ],
+   "flag": "🇬🇮"
   },
   {
    "a2": "GR",
@@ -1655,7 +1737,8 @@
      "code": "EUR",
      "name": "euro"
     }
-   ]
+   ],
+   "flag": "🇬🇷"
   },
   {
    "a2": "GL",
@@ -1675,7 +1758,8 @@
      "code": "DKK",
      "name": "Danish krone"
     }
-   ]
+   ],
+   "flag": "🇬🇱"
   },
   {
    "a2": "GD",
@@ -1695,7 +1779,8 @@
      "code": "XCD",
      "name": "Eastern Caribbean dollar"
     }
-   ]
+   ],
+   "flag": "🇬🇩"
   },
   {
    "a2": "GP",
@@ -1715,7 +1800,8 @@
      "code": "EUR",
      "name": "euro"
     }
-   ]
+   ],
+   "flag": "🇬🇵"
   },
   {
    "a2": "GU",
@@ -1735,7 +1821,8 @@
      "code": "USD",
      "name": "United States dollar"
     }
-   ]
+   ],
+   "flag": "🇬🇺"
   },
   {
    "a2": "GT",
@@ -1755,7 +1842,8 @@
      "code": "GTQ",
      "name": "quetzal"
     }
-   ]
+   ],
+   "flag": "🇬🇹"
   },
   {
    "a2": "GG",
@@ -1775,7 +1863,8 @@
      "code": "GBP",
      "name": "pound sterling"
     }
-   ]
+   ],
+   "flag": "🇬🇬"
   },
   {
    "a2": "GN",
@@ -1795,7 +1884,8 @@
      "code": "GNF",
      "name": "Guinean franc"
     }
-   ]
+   ],
+   "flag": "🇬🇳"
   },
   {
    "a2": "GW",
@@ -1815,7 +1905,8 @@
      "code": "XOF",
      "name": "West African CFA franc"
     }
-   ]
+   ],
+   "flag": "🇬🇼"
   },
   {
    "a2": "GY",
@@ -1835,7 +1926,8 @@
      "code": "GYD",
      "name": "Guyanese dollar"
     }
-   ]
+   ],
+   "flag": "🇬🇾"
   },
   {
    "a2": "HT",
@@ -1855,7 +1947,8 @@
      "code": "HTG",
      "name": "gourde"
     }
-   ]
+   ],
+   "flag": "🇭🇹"
   },
   {
    "a2": "HM",
@@ -1868,7 +1961,8 @@
    "tld": [
     ".hm"
    ],
-   "currencies": []
+   "currencies": [],
+   "flag": "🇭🇲"
   },
   {
    "a2": "HN",
@@ -1888,7 +1982,8 @@
      "code": "HNL",
      "name": "Honduran lempira"
     }
-   ]
+   ],
+   "flag": "🇭🇳"
   },
   {
    "a2": "HK",
@@ -1908,7 +2003,8 @@
      "code": "HKD",
      "name": "Hong Kong dollar"
     }
-   ]
+   ],
+   "flag": "🇭🇰"
   },
   {
    "a2": "HU",
@@ -1928,7 +2024,8 @@
      "code": "HUF",
      "name": "forint"
     }
-   ]
+   ],
+   "flag": "🇭🇺"
   },
   {
    "a2": "IS",
@@ -1948,7 +2045,8 @@
      "code": "ISK",
      "name": "Icelandic króna"
     }
-   ]
+   ],
+   "flag": "🇮🇸"
   },
   {
    "a2": "IN",
@@ -1979,7 +2077,8 @@
      "code": "INR",
      "name": "Indian rupee"
     }
-   ]
+   ],
+   "flag": "🇮🇳"
   },
   {
    "a2": "ID",
@@ -1999,7 +2098,8 @@
      "code": "IDR",
      "name": "rupiah"
     }
-   ]
+   ],
+   "flag": "🇮🇩"
   },
   {
    "a2": "IR",
@@ -2020,7 +2120,8 @@
      "code": "IRR",
      "name": "Iranian rial"
     }
-   ]
+   ],
+   "flag": "🇮🇷"
   },
   {
    "a2": "IQ",
@@ -2040,7 +2141,8 @@
      "code": "IQD",
      "name": "Iraqi dinar"
     }
-   ]
+   ],
+   "flag": "🇮🇶"
   },
   {
    "a2": "IE",
@@ -2060,7 +2162,8 @@
      "code": "EUR",
      "name": "euro"
     }
-   ]
+   ],
+   "flag": "🇮🇪"
   },
   {
    "a2": "IM",
@@ -2080,7 +2183,8 @@
      "code": "GBP",
      "name": "pound sterling"
     }
-   ]
+   ],
+   "flag": "🇮🇲"
   },
   {
    "a2": "IL",
@@ -2101,7 +2205,8 @@
      "code": "ILS",
      "name": "new shekel"
     }
-   ]
+   ],
+   "flag": "🇮🇱"
   },
   {
    "a2": "IT",
@@ -2121,7 +2226,8 @@
      "code": "EUR",
      "name": "euro"
     }
-   ]
+   ],
+   "flag": "🇮🇹"
   },
   {
    "a2": "CI",
@@ -2141,7 +2247,8 @@
      "code": "XOF",
      "name": "West African CFA franc"
     }
-   ]
+   ],
+   "flag": "🇨🇮"
   },
   {
    "a2": "JM",
@@ -2161,7 +2268,8 @@
      "code": "JMD",
      "name": "Jamaican dollar"
     }
-   ]
+   ],
+   "flag": "🇯🇲"
   },
   {
    "a2": "JP",
@@ -2181,7 +2289,8 @@
      "code": "JPY",
      "name": "yen"
     }
-   ]
+   ],
+   "flag": "🇯🇵"
   },
   {
    "a2": "JE",
@@ -2201,7 +2310,8 @@
      "code": "GBP",
      "name": "pound sterling"
     }
-   ]
+   ],
+   "flag": "🇯🇪"
   },
   {
    "a2": "JO",
@@ -2222,7 +2332,8 @@
      "code": "JOD",
      "name": "Jordanian dinar"
     }
-   ]
+   ],
+   "flag": "🇯🇴"
   },
   {
    "a2": "KZ",
@@ -2243,7 +2354,8 @@
      "code": "KZT",
      "name": "Kazakhstani tenge"
     }
-   ]
+   ],
+   "flag": "🇰🇿"
   },
   {
    "a2": "KE",
@@ -2263,7 +2375,8 @@
      "code": "KES",
      "name": "Kenyan shilling"
     }
-   ]
+   ],
+   "flag": "🇰🇪"
   },
   {
    "a2": "NL",
@@ -2295,7 +2408,8 @@
      "code": "XCG",
      "name": "Caribbean guilder"
     }
-   ]
+   ],
+   "flag": "🇳🇱"
   },
   {
    "a2": "KI",
@@ -2315,7 +2429,8 @@
      "code": "AUD",
      "name": "Australian dollar"
     }
-   ]
+   ],
+   "flag": "🇰🇮"
   },
   {
    "a2": "KW",
@@ -2335,7 +2450,8 @@
      "code": "KWD",
      "name": "Kuwaiti dinar"
     }
-   ]
+   ],
+   "flag": "🇰🇼"
   },
   {
    "a2": "KG",
@@ -2355,7 +2471,8 @@
      "code": "KGS",
      "name": "Kyrgyz som"
     }
-   ]
+   ],
+   "flag": "🇰🇬"
   },
   {
    "a2": "LA",
@@ -2375,7 +2492,8 @@
      "code": "LAK",
      "name": "Lao kip"
     }
-   ]
+   ],
+   "flag": "🇱🇦"
   },
   {
    "a2": "LV",
@@ -2395,7 +2513,8 @@
      "code": "EUR",
      "name": "euro"
     }
-   ]
+   ],
+   "flag": "🇱🇻"
   },
   {
    "a2": "LB",
@@ -2415,7 +2534,8 @@
      "code": "LBP",
      "name": "Lebanese pound"
     }
-   ]
+   ],
+   "flag": "🇱🇧"
   },
   {
    "a2": "LS",
@@ -2439,7 +2559,8 @@
      "code": "ZAR",
      "name": "rand"
     }
-   ]
+   ],
+   "flag": "🇱🇸"
   },
   {
    "a2": "LR",
@@ -2459,7 +2580,8 @@
      "code": "LRD",
      "name": "Liberian dollar"
     }
-   ]
+   ],
+   "flag": "🇱🇷"
   },
   {
    "a2": "LY",
@@ -2479,7 +2601,8 @@
      "code": "LYD",
      "name": "Libyan dinar"
     }
-   ]
+   ],
+   "flag": "🇱🇾"
   },
   {
    "a2": "LI",
@@ -2499,7 +2622,8 @@
      "code": "CHF",
      "name": "Swiss franc"
     }
-   ]
+   ],
+   "flag": "🇱🇮"
   },
   {
    "a2": "LT",
@@ -2519,7 +2643,8 @@
      "code": "EUR",
      "name": "euro"
     }
-   ]
+   ],
+   "flag": "🇱🇹"
   },
   {
    "a2": "LU",
@@ -2539,7 +2664,8 @@
      "code": "EUR",
      "name": "euro"
     }
-   ]
+   ],
+   "flag": "🇱🇺"
   },
   {
    "a2": "MO",
@@ -2563,7 +2689,8 @@
      "code": "MOP",
      "name": "Macanese pataca"
     }
-   ]
+   ],
+   "flag": "🇲🇴"
   },
   {
    "a2": "MG",
@@ -2583,7 +2710,8 @@
      "code": "MGA",
      "name": "ariary"
     }
-   ]
+   ],
+   "flag": "🇲🇬"
   },
   {
    "a2": "MW",
@@ -2603,7 +2731,8 @@
      "code": "MWK",
      "name": "Malawian kwacha"
     }
-   ]
+   ],
+   "flag": "🇲🇼"
   },
   {
    "a2": "MY",
@@ -2623,7 +2752,8 @@
      "code": "MYR",
      "name": "Malaysian ringgit"
     }
-   ]
+   ],
+   "flag": "🇲🇾"
   },
   {
    "a2": "MV",
@@ -2643,7 +2773,8 @@
      "code": "MVR",
      "name": "Maldivian rufiyaa"
     }
-   ]
+   ],
+   "flag": "🇲🇻"
   },
   {
    "a2": "ML",
@@ -2663,7 +2794,8 @@
      "code": "XOF",
      "name": "West African CFA franc"
     }
-   ]
+   ],
+   "flag": "🇲🇱"
   },
   {
    "a2": "MT",
@@ -2683,7 +2815,8 @@
      "code": "EUR",
      "name": "euro"
     }
-   ]
+   ],
+   "flag": "🇲🇹"
   },
   {
    "a2": "MH",
@@ -2703,7 +2836,8 @@
      "code": "USD",
      "name": "United States dollar"
     }
-   ]
+   ],
+   "flag": "🇲🇭"
   },
   {
    "a2": "MQ",
@@ -2723,7 +2857,8 @@
      "code": "EUR",
      "name": "euro"
     }
-   ]
+   ],
+   "flag": "🇲🇶"
   },
   {
    "a2": "MR",
@@ -2743,7 +2878,8 @@
      "code": "MRU",
      "name": "Mauritanian ouguiya"
     }
-   ]
+   ],
+   "flag": "🇲🇷"
   },
   {
    "a2": "MU",
@@ -2763,7 +2899,8 @@
      "code": "MUR",
      "name": "Mauritian rupee"
     }
-   ]
+   ],
+   "flag": "🇲🇺"
   },
   {
    "a2": "YT",
@@ -2783,7 +2920,8 @@
      "code": "EUR",
      "name": "euro"
     }
-   ]
+   ],
+   "flag": "🇾🇹"
   },
   {
    "a2": "MX",
@@ -2803,7 +2941,8 @@
      "code": "MXN",
      "name": "peso"
     }
-   ]
+   ],
+   "flag": "🇲🇽"
   },
   {
    "a2": "MD",
@@ -2823,7 +2962,8 @@
      "code": "MDL",
      "name": "Moldovan leu"
     }
-   ]
+   ],
+   "flag": "🇲🇩"
   },
   {
    "a2": "MC",
@@ -2843,7 +2983,8 @@
      "code": "EUR",
      "name": "euro"
     }
-   ]
+   ],
+   "flag": "🇲🇨"
   },
   {
    "a2": "MN",
@@ -2863,7 +3004,8 @@
      "code": "MNT",
      "name": "Mongolian tögrög"
     }
-   ]
+   ],
+   "flag": "🇲🇳"
   },
   {
    "a2": "ME",
@@ -2883,7 +3025,8 @@
      "code": "EUR",
      "name": "euro"
     }
-   ]
+   ],
+   "flag": "🇲🇪"
   },
   {
    "a2": "MS",
@@ -2903,7 +3046,8 @@
      "code": "XCD",
      "name": "Eastern Caribbean dollar"
     }
-   ]
+   ],
+   "flag": "🇲🇸"
   },
   {
    "a2": "MA",
@@ -2923,7 +3067,8 @@
      "code": "MAD",
      "name": "Moroccan dirham"
     }
-   ]
+   ],
+   "flag": "🇲🇦"
   },
   {
    "a2": "MZ",
@@ -2943,7 +3088,8 @@
      "code": "MZN",
      "name": "Mozambican metical"
     }
-   ]
+   ],
+   "flag": "🇲🇿"
   },
   {
    "a2": "MM",
@@ -2963,7 +3109,8 @@
      "code": "MMK",
      "name": "kyat"
     }
-   ]
+   ],
+   "flag": "🇲🇲"
   },
   {
    "a2": "NA",
@@ -2987,7 +3134,8 @@
      "code": "ZAR",
      "name": "rand"
     }
-   ]
+   ],
+   "flag": "🇳🇦"
   },
   {
    "a2": "NR",
@@ -3007,7 +3155,8 @@
      "code": "AUD",
      "name": "Australian dollar"
     }
-   ]
+   ],
+   "flag": "🇳🇷"
   },
   {
    "a2": "NP",
@@ -3027,7 +3176,8 @@
      "code": "NPR",
      "name": "Nepalese rupee"
     }
-   ]
+   ],
+   "flag": "🇳🇵"
   },
   {
    "a2": "NC",
@@ -3047,7 +3197,8 @@
      "code": "XPF",
      "name": "CFP Franc"
     }
-   ]
+   ],
+   "flag": "🇳🇨"
   },
   {
    "a2": "NZ",
@@ -3067,7 +3218,8 @@
      "code": "NZD",
      "name": "New Zealand dollar"
     }
-   ]
+   ],
+   "flag": "🇳🇿"
   },
   {
    "a2": "NI",
@@ -3087,7 +3239,8 @@
      "code": "NIO",
      "name": "Nicaraguan córdoba"
     }
-   ]
+   ],
+   "flag": "🇳🇮"
   },
   {
    "a2": "NE",
@@ -3107,7 +3260,8 @@
      "code": "XOF",
      "name": "West African CFA franc"
     }
-   ]
+   ],
+   "flag": "🇳🇪"
   },
   {
    "a2": "NG",
@@ -3127,7 +3281,8 @@
      "code": "NGN",
      "name": "naira"
     }
-   ]
+   ],
+   "flag": "🇳🇬"
   },
   {
    "a2": "NU",
@@ -3147,7 +3302,8 @@
      "code": "NZD",
      "name": "New Zealand dollar"
     }
-   ]
+   ],
+   "flag": "🇳🇺"
   },
   {
    "a2": "NF",
@@ -3167,7 +3323,8 @@
      "code": "AUD",
      "name": "Australian dollar"
     }
-   ]
+   ],
+   "flag": "🇳🇫"
   },
   {
    "a2": "KP",
@@ -3187,7 +3344,8 @@
      "code": "KPW",
      "name": "North Korean won"
     }
-   ]
+   ],
+   "flag": "🇰🇵"
   },
   {
    "a2": "MK",
@@ -3207,7 +3365,8 @@
      "code": "MKD",
      "name": "Macedonian denar"
     }
-   ]
+   ],
+   "flag": "🇲🇰"
   },
   {
    "a2": "MP",
@@ -3227,7 +3386,8 @@
      "code": "USD",
      "name": "United States dollar"
     }
-   ]
+   ],
+   "flag": "🇲🇵"
   },
   {
    "a2": "NO",
@@ -3247,7 +3407,8 @@
      "code": "NOK",
      "name": "Norwegian krone"
     }
-   ]
+   ],
+   "flag": "🇳🇴"
   },
   {
    "a2": "OM",
@@ -3267,7 +3428,8 @@
      "code": "OMR",
      "name": "Omani rial"
     }
-   ]
+   ],
+   "flag": "🇴🇲"
   },
   {
    "a2": "PK",
@@ -3287,7 +3449,8 @@
      "code": "PKR",
      "name": "Pakistani rupee"
     }
-   ]
+   ],
+   "flag": "🇵🇰"
   },
   {
    "a2": "PW",
@@ -3307,7 +3470,8 @@
      "code": "USD",
      "name": "United States dollar"
     }
-   ]
+   ],
+   "flag": "🇵🇼"
   },
   {
    "a2": "PS",
@@ -3327,7 +3491,8 @@
      "code": "ILS",
      "name": "new shekel"
     }
-   ]
+   ],
+   "flag": "🇵🇸"
   },
   {
    "a2": "PA",
@@ -3351,7 +3516,8 @@
      "code": "USD",
      "name": "United States dollar"
     }
-   ]
+   ],
+   "flag": "🇵🇦"
   },
   {
    "a2": "PG",
@@ -3371,7 +3537,8 @@
      "code": "PGK",
      "name": "kina"
     }
-   ]
+   ],
+   "flag": "🇵🇬"
   },
   {
    "a2": "PY",
@@ -3391,7 +3558,8 @@
      "code": "PYG",
      "name": "Paraguayan guaraní"
     }
-   ]
+   ],
+   "flag": "🇵🇾"
   },
   {
    "a2": "CN",
@@ -3414,7 +3582,8 @@
      "code": "CNY",
      "name": "renminbi"
     }
-   ]
+   ],
+   "flag": "🇨🇳"
   },
   {
    "a2": "PE",
@@ -3434,7 +3603,8 @@
      "code": "PEN",
      "name": "Nuevo sol"
     }
-   ]
+   ],
+   "flag": "🇵🇪"
   },
   {
    "a2": "PH",
@@ -3454,7 +3624,8 @@
      "code": "PHP",
      "name": "Philippine peso"
     }
-   ]
+   ],
+   "flag": "🇵🇭"
   },
   {
    "a2": "PN",
@@ -3474,7 +3645,8 @@
      "code": "NZD",
      "name": "New Zealand dollar"
     }
-   ]
+   ],
+   "flag": "🇵🇳"
   },
   {
    "a2": "PL",
@@ -3498,7 +3670,8 @@
      "code": "PLZ",
      "name": "złoty"
     }
-   ]
+   ],
+   "flag": "🇵🇱"
   },
   {
    "a2": "PT",
@@ -3518,7 +3691,8 @@
      "code": "EUR",
      "name": "euro"
     }
-   ]
+   ],
+   "flag": "🇵🇹"
   },
   {
    "a2": "PR",
@@ -3539,7 +3713,8 @@
      "code": "USD",
      "name": "United States dollar"
     }
-   ]
+   ],
+   "flag": "🇵🇷"
   },
   {
    "a2": "QA",
@@ -3559,7 +3734,8 @@
      "code": "QAR",
      "name": "Qatari riyal"
     }
-   ]
+   ],
+   "flag": "🇶🇦"
   },
   {
    "a2": "CG",
@@ -3579,7 +3755,8 @@
      "code": "XAF",
      "name": "Central African CFA franc"
     }
-   ]
+   ],
+   "flag": "🇨🇬"
   },
   {
    "a2": "RO",
@@ -3599,7 +3776,8 @@
      "code": "RON",
      "name": "Romanian leu"
     }
-   ]
+   ],
+   "flag": "🇷🇴"
   },
   {
    "a2": "RU",
@@ -3622,7 +3800,8 @@
      "code": "RUB",
      "name": "Russian ruble"
     }
-   ]
+   ],
+   "flag": "🇷🇺"
   },
   {
    "a2": "RW",
@@ -3642,7 +3821,8 @@
      "code": "RWF",
      "name": "Rwandan franc"
     }
-   ]
+   ],
+   "flag": "🇷🇼"
   },
   {
    "a2": "RE",
@@ -3662,7 +3842,8 @@
      "code": "EUR",
      "name": "euro"
     }
-   ]
+   ],
+   "flag": "🇷🇪"
   },
   {
    "a2": "BL",
@@ -3682,7 +3863,8 @@
      "code": "EUR",
      "name": "euro"
     }
-   ]
+   ],
+   "flag": "🇧🇱"
   },
   {
    "a2": "SH",
@@ -3706,7 +3888,8 @@
      "code": "SHP",
      "name": "Saint Helena pound"
     }
-   ]
+   ],
+   "flag": "🇸🇭"
   },
   {
    "a2": "KN",
@@ -3726,7 +3909,8 @@
      "code": "XCD",
      "name": "Eastern Caribbean dollar"
     }
-   ]
+   ],
+   "flag": "🇰🇳"
   },
   {
    "a2": "LC",
@@ -3746,7 +3930,8 @@
      "code": "XCD",
      "name": "Eastern Caribbean dollar"
     }
-   ]
+   ],
+   "flag": "🇱🇨"
   },
   {
    "a2": "PM",
@@ -3767,7 +3952,8 @@
      "code": "EUR",
      "name": "euro"
     }
-   ]
+   ],
+   "flag": "🇵🇲"
   },
   {
    "a2": "VC",
@@ -3787,7 +3973,8 @@
      "code": "XCD",
      "name": "Eastern Caribbean dollar"
     }
-   ]
+   ],
+   "flag": "🇻🇨"
   },
   {
    "a2": "MF",
@@ -3807,7 +3994,8 @@
      "code": "EUR",
      "name": "euro"
     }
-   ]
+   ],
+   "flag": "🇲🇫"
   },
   {
    "a2": "WS",
@@ -3827,7 +4015,8 @@
      "code": "WST",
      "name": "Samoan tālā"
     }
-   ]
+   ],
+   "flag": "🇼🇸"
   },
   {
    "a2": "SM",
@@ -3847,7 +4036,8 @@
      "code": "EUR",
      "name": "euro"
     }
-   ]
+   ],
+   "flag": "🇸🇲"
   },
   {
    "a2": "SA",
@@ -3868,7 +4058,8 @@
      "code": "SAR",
      "name": "Saudi riyal"
     }
-   ]
+   ],
+   "flag": "🇸🇦"
   },
   {
    "a2": "SN",
@@ -3888,7 +4079,8 @@
      "code": "XOF",
      "name": "West African CFA franc"
     }
-   ]
+   ],
+   "flag": "🇸🇳"
   },
   {
    "a2": "RS",
@@ -3909,7 +4101,8 @@
      "code": "RSD",
      "name": "Serbian dinar"
     }
-   ]
+   ],
+   "flag": "🇷🇸"
   },
   {
    "a2": "SC",
@@ -3929,7 +4122,8 @@
      "code": "SCR",
      "name": "Seychellois rupee"
     }
-   ]
+   ],
+   "flag": "🇸🇨"
   },
   {
    "a2": "SL",
@@ -3949,7 +4143,8 @@
      "code": "SLE",
      "name": "leone"
     }
-   ]
+   ],
+   "flag": "🇸🇱"
   },
   {
    "a2": "SG",
@@ -3969,7 +4164,8 @@
      "code": "SGD",
      "name": "Singapore dollar"
     }
-   ]
+   ],
+   "flag": "🇸🇬"
   },
   {
    "a2": "SX",
@@ -3989,7 +4185,8 @@
      "code": "XCG",
      "name": "Caribbean guilder"
     }
-   ]
+   ],
+   "flag": "🇸🇽"
   },
   {
    "a2": "SK",
@@ -4009,7 +4206,8 @@
      "code": "EUR",
      "name": "euro"
     }
-   ]
+   ],
+   "flag": "🇸🇰"
   },
   {
    "a2": "SI",
@@ -4029,7 +4227,8 @@
      "code": "EUR",
      "name": "euro"
     }
-   ]
+   ],
+   "flag": "🇸🇮"
   },
   {
    "a2": "SB",
@@ -4049,7 +4248,8 @@
      "code": "SBD",
      "name": "Solomon Islands dollar"
     }
-   ]
+   ],
+   "flag": "🇸🇧"
   },
   {
    "a2": "SO",
@@ -4069,7 +4269,8 @@
      "code": "SOS",
      "name": "Somali shilling"
     }
-   ]
+   ],
+   "flag": "🇸🇴"
   },
   {
    "a2": "ZA",
@@ -4089,7 +4290,8 @@
      "code": "ZAR",
      "name": "rand"
     }
-   ]
+   ],
+   "flag": "🇿🇦"
   },
   {
    "a2": "GS",
@@ -4109,7 +4311,8 @@
      "code": "GBP",
      "name": "pound sterling"
     }
-   ]
+   ],
+   "flag": "🇬🇸"
   },
   {
    "a2": "KR",
@@ -4130,7 +4333,8 @@
      "code": "KRW",
      "name": "won"
     }
-   ]
+   ],
+   "flag": "🇰🇷"
   },
   {
    "a2": "SS",
@@ -4150,7 +4354,8 @@
      "code": "SSP",
      "name": "South Sudanese pound"
     }
-   ]
+   ],
+   "flag": "🇸🇸"
   },
   {
    "a2": "ES",
@@ -4170,7 +4375,8 @@
      "code": "EUR",
      "name": "euro"
     }
-   ]
+   ],
+   "flag": "🇪🇸"
   },
   {
    "a2": "LK",
@@ -4191,7 +4397,8 @@
      "code": "LKR",
      "name": "Sri Lankan rupee"
     }
-   ]
+   ],
+   "flag": "🇱🇰"
   },
   {
    "a2": "SD",
@@ -4211,7 +4418,8 @@
      "code": "SDG",
      "name": "Sudanese pound"
     }
-   ]
+   ],
+   "flag": "🇸🇩"
   },
   {
    "a2": "SR",
@@ -4231,7 +4439,8 @@
      "code": "SRD",
      "name": "Surinamese dollar"
     }
-   ]
+   ],
+   "flag": "🇸🇷"
   },
   {
    "a2": "SJ",
@@ -4249,7 +4458,8 @@
      "code": "NOK",
      "name": "Norwegian krone"
     }
-   ]
+   ],
+   "flag": "🇸🇯"
   },
   {
    "a2": "SE",
@@ -4269,7 +4479,8 @@
      "code": "SEK",
      "name": "Swedish krona"
     }
-   ]
+   ],
+   "flag": "🇸🇪"
   },
   {
    "a2": "CH",
@@ -4290,7 +4501,8 @@
      "code": "CHF",
      "name": "Swiss franc"
     }
-   ]
+   ],
+   "flag": "🇨🇭"
   },
   {
    "a2": "SY",
@@ -4310,7 +4522,8 @@
      "code": "SYP",
      "name": "Syrian pound"
     }
-   ]
+   ],
+   "flag": "🇸🇾"
   },
   {
    "a2": "ST",
@@ -4330,7 +4543,8 @@
      "code": "STN",
      "name": "São Tomé and Príncipe dobra"
     }
-   ]
+   ],
+   "flag": "🇸🇹"
   },
   {
    "a2": "TW",
@@ -4350,7 +4564,8 @@
      "code": "TWD",
      "name": "New Taiwan dollar"
     }
-   ]
+   ],
+   "flag": "🇹🇼"
   },
   {
    "a2": "TJ",
@@ -4370,7 +4585,8 @@
      "code": "TJS",
      "name": "Tajikistani somoni"
     }
-   ]
+   ],
+   "flag": "🇹🇯"
   },
   {
    "a2": "TZ",
@@ -4390,7 +4606,8 @@
      "code": "TZS",
      "name": "Tanzanian shilling"
     }
-   ]
+   ],
+   "flag": "🇹🇿"
   },
   {
    "a2": "TH",
@@ -4410,7 +4627,8 @@
      "code": "THB",
      "name": "baht"
     }
-   ]
+   ],
+   "flag": "🇹🇭"
   },
   {
    "a2": "BS",
@@ -4430,7 +4648,8 @@
      "code": "BSD",
      "name": "Bahamian dollar"
     }
-   ]
+   ],
+   "flag": "🇧🇸"
   },
   {
    "a2": "GM",
@@ -4450,7 +4669,8 @@
      "code": "GMD",
      "name": "dalasi"
     }
-   ]
+   ],
+   "flag": "🇬🇲"
   },
   {
    "a2": "TL",
@@ -4470,7 +4690,8 @@
      "code": "USD",
      "name": "United States dollar"
     }
-   ]
+   ],
+   "flag": "🇹🇱"
   },
   {
    "a2": "TG",
@@ -4490,7 +4711,8 @@
      "code": "XOF",
      "name": "West African CFA franc"
     }
-   ]
+   ],
+   "flag": "🇹🇬"
   },
   {
    "a2": "TK",
@@ -4510,7 +4732,8 @@
      "code": "NZD",
      "name": "New Zealand dollar"
     }
-   ]
+   ],
+   "flag": "🇹🇰"
   },
   {
    "a2": "TO",
@@ -4530,7 +4753,8 @@
      "code": "TOP",
      "name": "Tongan paʻanga"
     }
-   ]
+   ],
+   "flag": "🇹🇴"
   },
   {
    "a2": "TT",
@@ -4550,7 +4774,8 @@
      "code": "TTD",
      "name": "Trinidad and Tobago dollar"
     }
-   ]
+   ],
+   "flag": "🇹🇹"
   },
   {
    "a2": "TN",
@@ -4570,7 +4795,8 @@
      "code": "TND",
      "name": "Tunisian dinar"
     }
-   ]
+   ],
+   "flag": "🇹🇳"
   },
   {
    "a2": "TR",
@@ -4590,7 +4816,8 @@
      "code": "TRY",
      "name": "Turkish lira"
     }
-   ]
+   ],
+   "flag": "🇹🇷"
   },
   {
    "a2": "TM",
@@ -4610,7 +4837,8 @@
      "code": "TMT",
      "name": "Turkmenistan new manat"
     }
-   ]
+   ],
+   "flag": "🇹🇲"
   },
   {
    "a2": "TC",
@@ -4630,7 +4858,8 @@
      "code": "USD",
      "name": "United States dollar"
     }
-   ]
+   ],
+   "flag": "🇹🇨"
   },
   {
    "a2": "TV",
@@ -4650,7 +4879,8 @@
      "code": "AUD",
      "name": "Australian dollar"
     }
-   ]
+   ],
+   "flag": "🇹🇻"
   },
   {
    "a2": "UG",
@@ -4670,7 +4900,8 @@
      "code": "UGX",
      "name": "Ugandan shilling"
     }
-   ]
+   ],
+   "flag": "🇺🇬"
   },
   {
    "a2": "UA",
@@ -4690,7 +4921,8 @@
      "code": "UAH",
      "name": "hryvnia"
     }
-   ]
+   ],
+   "flag": "🇺🇦"
   },
   {
    "a2": "AE",
@@ -4711,7 +4943,8 @@
      "code": "AED",
      "name": "United Arab Emirates dirham"
     }
-   ]
+   ],
+   "flag": "🇦🇪"
   },
   {
    "a2": "GB",
@@ -4731,7 +4964,8 @@
      "code": "GBP",
      "name": "pound sterling"
     }
-   ]
+   ],
+   "flag": "🇬🇧"
   },
   {
    "a2": "US",
@@ -4751,7 +4985,8 @@
      "code": "USD",
      "name": "United States dollar"
     }
-   ]
+   ],
+   "flag": "🇺🇸"
   },
   {
    "a2": "UM",
@@ -4767,7 +5002,8 @@
      "code": "USD",
      "name": "United States dollar"
     }
-   ]
+   ],
+   "flag": "🇺🇲"
   },
   {
    "a2": "VI",
@@ -4787,7 +5023,8 @@
      "code": "USD",
      "name": "United States dollar"
     }
-   ]
+   ],
+   "flag": "🇻🇮"
   },
   {
    "a2": "UY",
@@ -4807,7 +5044,8 @@
      "code": "UYU",
      "name": "Uruguayan peso"
     }
-   ]
+   ],
+   "flag": "🇺🇾"
   },
   {
    "a2": "UZ",
@@ -4827,7 +5065,8 @@
      "code": "UZS",
      "name": "Uzbek som"
     }
-   ]
+   ],
+   "flag": "🇺🇿"
   },
   {
    "a2": "VU",
@@ -4847,7 +5086,8 @@
      "code": "VUV",
      "name": "Vanuatu vatus"
     }
-   ]
+   ],
+   "flag": "🇻🇺"
   },
   {
    "a2": "VA",
@@ -4867,7 +5107,8 @@
      "code": "EUR",
      "name": "euro"
     }
-   ]
+   ],
+   "flag": "🇻🇦"
   },
   {
    "a2": "VE",
@@ -4887,7 +5128,8 @@
      "code": "VES",
      "name": "sovereign bolivar"
     }
-   ]
+   ],
+   "flag": "🇻🇪"
   },
   {
    "a2": "VN",
@@ -4907,7 +5149,8 @@
      "code": "VND",
      "name": "Vietnamese đồng"
     }
-   ]
+   ],
+   "flag": "🇻🇳"
   },
   {
    "a2": "WF",
@@ -4927,7 +5170,8 @@
      "code": "XPF",
      "name": "CFP Franc"
     }
-   ]
+   ],
+   "flag": "🇼🇫"
   },
   {
    "a2": "EH",
@@ -4945,7 +5189,8 @@
      "code": "MAD",
      "name": "Moroccan dirham"
     }
-   ]
+   ],
+   "flag": "🇪🇭"
   },
   {
    "a2": "YE",
@@ -4965,7 +5210,8 @@
      "code": "YER",
      "name": "Yemeni rial"
     }
-   ]
+   ],
+   "flag": "🇾🇪"
   },
   {
    "a2": "ZM",
@@ -4985,7 +5231,8 @@
      "code": "ZMW",
      "name": "Zambian Kwacha"
     }
-   ]
+   ],
+   "flag": "🇿🇲"
   },
   {
    "a2": "ZW",
@@ -5053,7 +5300,8 @@
      "code": "ZWR",
      "name": "Zimbabwean dollar"
     }
-   ]
+   ],
+   "flag": "🇿🇼"
   },
   {
    "a2": "AX",
@@ -5071,7 +5319,8 @@
      "code": "EUR",
      "name": "euro"
     }
-   ]
+   ],
+   "flag": "🇦🇽"
   }
  ]
 }
