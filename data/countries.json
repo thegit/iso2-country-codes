@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25",
+ "updated": "2026-12-02",
  "source": "Wikidata (CC0)",
  "countries": [
   {
@@ -153,13 +153,15 @@
    "a2": "AQ",
    "a3": "ATA",
    "num": "010",
-   "name": "Antarctic Treaty area",
-   "qid": "Q10372207",
+   "name": "Antarctica",
+   "qid": "Q51",
    "capital": "",
    "dial": [
     "+672"
    ],
-   "tld": [],
+   "tld": [
+    ".aq"
+   ],
    "currencies": [],
    "flag": "🇦🇶"
   },
@@ -576,7 +578,12 @@
    "tld": [
     ".bv"
    ],
-   "currencies": [],
+   "currencies": [
+    {
+     "code": "NOK",
+     "name": "Norwegian krone"
+    }
+   ],
    "flag": "🇧🇻"
   },
   {
@@ -606,7 +613,7 @@
    "num": "086",
    "name": "British Indian Ocean Territory",
    "qid": "Q43448",
-   "capital": "Diego Garcia",
+   "capital": "",
    "dial": [
     "+246"
    ],
@@ -1464,7 +1471,12 @@
    "tld": [
     ".fo"
    ],
-   "currencies": [],
+   "currencies": [
+    {
+     "code": "DKK",
+     "name": "Danish krone"
+    }
+   ],
    "flag": "🇫🇴"
   },
   {
@@ -1961,7 +1973,12 @@
    "tld": [
     ".hm"
    ],
-   "currencies": [],
+   "currencies": [
+    {
+     "code": "AUD",
+     "name": "Australian dollar"
+    }
+   ],
    "flag": "🇭🇲"
   },
   {
@@ -3034,7 +3051,7 @@
    "num": "500",
    "name": "Montserrat",
    "qid": "Q13353",
-   "capital": "Brades",
+   "capital": "Plymouth",
    "dial": [
     "+1664"
    ],
@@ -4278,7 +4295,7 @@
    "num": "710",
    "name": "South Africa",
    "qid": "Q258",
-   "capital": "Cape Town",
+   "capital": "Pretoria",
    "dial": [
     "+27"
    ],

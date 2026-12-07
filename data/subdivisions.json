@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25",
+ "updated": "2026-12-02",
  "source": "Wikidata (CC0)",
  "subdivisions": [
   {
@@ -1913,7 +1913,7 @@
   {
    "code": "BF-04",
    "country": "BF",
-   "name": "Nakambé (région)",
+   "name": "Nakambé",
    "qid": "Q543006"
   },
   {
@@ -3989,7 +3989,7 @@
   {
    "code": "CL-ML",
    "country": "CL",
-   "name": "Maule Región",
+   "name": "Maule Region",
    "qid": "Q2166"
   },
   {
@@ -8423,7 +8423,7 @@
   {
    "code": "GB-BDF",
    "country": "GB",
-   "name": "Bedford",
+   "name": "Borough of Bedford",
    "qid": "Q894077"
   },
   {
@@ -12425,7 +12425,7 @@
   {
    "code": "IS-HAF",
    "country": "IS",
-   "name": "Hafnarfjörður",
+   "name": "IS-HAF",
    "qid": "Q103725"
   },
   {
@@ -28679,7 +28679,7 @@
   {
    "code": "US-AZ",
    "country": "US",
-   "name": "US-AZ",
+   "name": "Arizona",
    "qid": "Q816"
   },
   {

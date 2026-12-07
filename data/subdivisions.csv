@@ -317,7 +317,7 @@ BE-WNA,BE,Namur,Q1125
 BF-01,BF,Bankui,Q527093
 BF-02,BF,Tannounyan,Q850043
 BF-03,BF,Kadiogo,Q515655
-BF-04,BF,Nakambé (région),Q543006
+BF-04,BF,Nakambé,Q543006
 BF-05,BF,Kuilsé,Q850064
 BF-06,BF,Nando,Q850075
 BF-07,BF,Nazinon,Q853405
@@ -663,7 +663,7 @@ CL-LI,CL,O'Higgins Region,Q2133
 CL-LL,CL,Los Lagos Region,Q2178
 CL-LR,CL,Los Ríos Region,Q2177
 CL-MA,CL,Magellan and the Chilean Antarctic Region,Q2189
-CL-ML,CL,Maule Región,Q2166
+CL-ML,CL,Maule Region,Q2166
 CL-NB,CL,Ñuble Region,Q24076693
 CL-RM,CL,Santiago Metropolitan Region,Q2131
 CL-TA,CL,Tarapacá Region,Q2114
@@ -1402,7 +1402,7 @@ GB-ANS,GB,Angus,Q202177
 GB-BAS,GB,Bath and North East Somerset,Q810793
 GB-BBD,GB,Blackburn with Darwen,Q880782
 GB-BCP,GB,"Bournemouth, Christchurch and Poole",Q54366459
-GB-BDF,GB,Bedford,Q894077
+GB-BDF,GB,Borough of Bedford,Q894077
 GB-BDG,GB,London Borough of Barking and Dagenham,Q205358
 GB-BEN,GB,London Borough of Brent,Q207201
 GB-BEX,GB,London Borough of Bexley,Q207208
@@ -2069,7 +2069,7 @@ IS-FLR,IS,Fljótsdalshreppur,Q1429028
 IS-GAR,IS,Garðabær,Q186142
 IS-GRN,IS,Grindavíkurbær,Q2796543
 IS-GRU,IS,Grundarfjarðarbær,Q1019459
-IS-HAF,IS,Hafnarfjörður,Q103725
+IS-HAF,IS,IS-HAF,Q103725
 IS-HUG,IS,Húnabyggð,Q112288159
 IS-HUV,IS,Húnaþing vestra,Q1652058
 IS-HVE,IS,Hveragerðisbær,Q1025701
@@ -4778,7 +4778,7 @@ US-AK,US,Alaska,Q797
 US-AL,US,Alabama,Q173
 US-AR,US,Arkansas,Q1612
 US-AS,US,American Samoa,Q16641
-US-AZ,US,US-AZ,Q816
+US-AZ,US,Arizona,Q816
 US-CA,US,California,Q99
 US-CO,US,Colorado,Q1261
 US-CT,US,Connecticut,Q779

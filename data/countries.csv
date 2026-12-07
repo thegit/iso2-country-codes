@@ -6,7 +6,7 @@ AS,ASM,016,American Samoa,Pago Pago,+1684,.as,USD,Q16641,🇦🇸
 AD,AND,020,Andorra,Andorra la Vella,+376,.ad,EUR,Q228,🇦🇩
 AO,AGO,024,Angola,Luanda,+244,.ao,AOA,Q916,🇦🇴
 AI,AIA,660,Anguilla,The Valley,+1264,.ai,XCD,Q25228,🇦🇮
-AQ,ATA,010,Antarctic Treaty area,,+672,,,Q10372207,🇦🇶
+AQ,ATA,010,Antarctica,,+672,.aq,,Q51,🇦🇶
 AG,ATG,028,Antigua and Barbuda,St. John's,+1268,.ag,XCD,Q781,🇦🇬
 AR,ARG,032,Argentina,Buenos Aires,+54,.ar,ARS,Q414,🇦🇷
 AM,ARM,051,Armenia,Yerevan,+374,.am .հայ,AMD,Q399,🇦🇲
@@ -26,9 +26,9 @@ BT,BTN,064,Bhutan,Thimphu,+975,.bt,BTN,Q917,🇧🇹
 BO,BOL,068,Bolivia,La Paz,+591,.bo,BOB,Q750,🇧🇴
 BA,BIH,070,Bosnia and Herzegovina,Sarajevo,+387,.ba,BAM,Q225,🇧🇦
 BW,BWA,072,Botswana,Gaborone,+267,.bw,BWP,Q963,🇧🇼
-BV,BVT,074,Bouvet Island,,,.bv,,Q23408,🇧🇻
+BV,BVT,074,Bouvet Island,,,.bv,NOK,Q23408,🇧🇻
 BR,BRA,076,Brazil,Brasília,+55,.br,BRL,Q155,🇧🇷
-IO,IOT,086,British Indian Ocean Territory,Diego Garcia,+246,.io,GBP USD,Q43448,🇮🇴
+IO,IOT,086,British Indian Ocean Territory,,+246,.io,GBP USD,Q43448,🇮🇴
 VG,VGB,092,British Virgin Islands,Road Town,+1284,.vg,USD,Q25305,🇻🇬
 BN,BRN,096,Brunei,Bandar Seri Begawan,+673,.bn,BND,Q921,🇧🇳
 BG,BGR,100,Bulgaria,Sofia,+359,.bg .бг,EUR,Q219,🇧🇬
@@ -68,7 +68,7 @@ EE,EST,233,Estonia,Tallinn,+372,.ee,EUR,Q191,🇪🇪
 SZ,SWZ,748,Eswatini,Mbabane,+268,.sz,SZL,Q1050,🇸🇿
 ET,ETH,231,Ethiopia,Addis Ababa,+251,.et,ETB,Q115,🇪🇹
 FK,FLK,238,Falkland Islands,Stanley,+500,.fk,FKP,Q9648,🇫🇰
-FO,FRO,234,Faroe Islands,Tórshavn,+298,.fo,,Q4628,🇫🇴
+FO,FRO,234,Faroe Islands,Tórshavn,+298,.fo,DKK,Q4628,🇫🇴
 FM,FSM,583,Federated States of Micronesia,Palikir,+691,.fm,USD,Q702,🇫🇲
 FJ,FJI,242,Fiji,Suva,+679,.fj,FJD,Q712,🇫🇯
 FI,FIN,246,Finland,Helsinki,+358,.fi,EUR,Q33,🇫🇮
@@ -92,7 +92,7 @@ GN,GIN,324,Guinea,Conakry,+224,.gn,GNF,Q1006,🇬🇳
 GW,GNB,624,Guinea-Bissau,Bissau,+245,.gw,XOF,Q1007,🇬🇼
 GY,GUY,328,Guyana,Georgetown,+592,.gy,GYD,Q734,🇬🇾
 HT,HTI,332,Haiti,Port-au-Prince,+509,.ht,HTG,Q790,🇭🇹
-HM,HMD,334,Heard Island and McDonald Islands,,,.hm,,Q131198,🇭🇲
+HM,HMD,334,Heard Island and McDonald Islands,,,.hm,AUD,Q131198,🇭🇲
 HN,HND,340,Honduras,Tegucigalpa,+504,.hn,HNL,Q783,🇭🇳
 HK,HKG,344,Hong Kong,,+852,.hk,HKD,Q8646,🇭🇰
 HU,HUN,348,Hungary,Budapest,+36,.hu,HUF,Q28,🇭🇺
@@ -142,7 +142,7 @@ MD,MDA,498,Moldova,Chișinău,+373,.md,MDL,Q217,🇲🇩
 MC,MCO,492,Monaco,Monaco,+377,.mc,EUR,Q235,🇲🇨
 MN,MNG,496,Mongolia,Ulaanbaatar,+976,.mn,MNT,Q711,🇲🇳
 ME,MNE,499,Montenegro,Podgorica,+382,.me,EUR,Q236,🇲🇪
-MS,MSR,500,Montserrat,Brades,+1664,.ms,XCD,Q13353,🇲🇸
+MS,MSR,500,Montserrat,Plymouth,+1664,.ms,XCD,Q13353,🇲🇸
 MA,MAR,504,Morocco,Rabat,+212,.ma,MAD,Q1028,🇲🇦
 MZ,MOZ,508,Mozambique,Maputo,+258,.mz,MZN,Q1029,🇲🇿
 MM,MMR,104,Myanmar,Naypyidaw,+95,.mm,MMK,Q836,🇲🇲
@@ -200,7 +200,7 @@ SK,SVK,703,Slovakia,Bratislava,+421,.sk,EUR,Q214,🇸🇰
 SI,SVN,705,Slovenia,Ljubljana,+386,.si,EUR,Q215,🇸🇮
 SB,SLB,090,Solomon Islands,Honiara,+677,.sb,SBD,Q685,🇸🇧
 SO,SOM,706,Somalia,Mogadishu,+252,.so,SOS,Q1045,🇸🇴
-ZA,ZAF,710,South Africa,Cape Town,+27,.za,ZAR,Q258,🇿🇦
+ZA,ZAF,710,South Africa,Pretoria,+27,.za,ZAR,Q258,🇿🇦
 GS,SGS,239,South Georgia and the South Sandwich Islands,King Edward Point,+500,.gs,GBP,Q35086,🇬🇸
 KR,KOR,410,South Korea,Seoul,+82,.kr .한국,KRW,Q884,🇰🇷
 SS,SSD,728,South Sudan,Juba,+211,.ss,SSP,Q958,🇸🇸
