@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-09",
  "source": "Wikidata (CC0)",
  "countries": [
   {
@@ -108,27 +108,6 @@
    "flag": "🇦🇩"
   },
   {
-   "a2": "AO",
-   "a3": "AGO",
-   "num": "024",
-   "name": "Angola",
-   "qid": "Q916",
-   "capital": "Luanda",
-   "dial": [
-    "+244"
-   ],
-   "tld": [
-    ".ao"
-   ],
-   "currencies": [
-    {
-     "code": "AOA",
-     "name": "kwanza"
-    }
-   ],
-   "flag": "🇦🇴"
-  },
-  {
    "a2": "AI",
    "a3": "AIA",
    "num": "660",
@@ -185,6 +164,27 @@
     }
    ],
    "flag": "🇦🇬"
+  },
+  {
+   "a2": "AO",
+   "a3": "AGO",
+   "num": "024",
+   "name": "AO",
+   "qid": "Q916",
+   "capital": "Luanda",
+   "dial": [
+    "+244"
+   ],
+   "tld": [
+    ".ao"
+   ],
+   "currencies": [
+    {
+     "code": "AOA",
+     "name": "kwanza"
+    }
+   ],
+   "flag": "🇦🇴"
   },
   {
    "a2": "AR",

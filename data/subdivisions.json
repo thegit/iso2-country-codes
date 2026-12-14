@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-09",
  "source": "Wikidata (CC0)",
  "subdivisions": [
   {
@@ -565,6 +565,12 @@
    "country": "AO",
    "name": "Moxico Province",
    "qid": "Q173988"
+  },
+  {
+   "code": "AO-MXL",
+   "country": "AO",
+   "name": "Moxico Leste",
+   "qid": "Q131747679"
   },
   {
    "code": "AO-NAM",
