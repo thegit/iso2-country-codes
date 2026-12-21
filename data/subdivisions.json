@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-16",
  "source": "Wikidata (CC0)",
  "subdivisions": [
   {
@@ -6235,6 +6235,72 @@
    "country": "DZ",
    "name": "El Meniaa Province",
    "qid": "Q76520264"
+  },
+  {
+   "code": "DZ-59",
+   "country": "DZ",
+   "name": "Aflou Province",
+   "qid": "Q136956694"
+  },
+  {
+   "code": "DZ-60",
+   "country": "DZ",
+   "name": "Barika Province",
+   "qid": "Q131588587"
+  },
+  {
+   "code": "DZ-61",
+   "country": "DZ",
+   "name": "El Kantara Province",
+   "qid": "Q136956697"
+  },
+  {
+   "code": "DZ-62",
+   "country": "DZ",
+   "name": "Bir El Ater Province",
+   "qid": "Q136956698"
+  },
+  {
+   "code": "DZ-63",
+   "country": "DZ",
+   "name": "El Aricha Province",
+   "qid": "Q139936248"
+  },
+  {
+   "code": "DZ-64",
+   "country": "DZ",
+   "name": "Ksar Chellala Province",
+   "qid": "Q136956695"
+  },
+  {
+   "code": "DZ-65",
+   "country": "DZ",
+   "name": "Aïn Oussera Province",
+   "qid": "Q136806466"
+  },
+  {
+   "code": "DZ-66",
+   "country": "DZ",
+   "name": "Messaad Province",
+   "qid": "Q131588980"
+  },
+  {
+   "code": "DZ-67",
+   "country": "DZ",
+   "name": "Ksar El Boukhari Province",
+   "qid": "Q136956696"
+  },
+  {
+   "code": "DZ-68",
+   "country": "DZ",
+   "name": "Bou Saâda Province",
+   "qid": "Q131925452"
+  },
+  {
+   "code": "DZ-69",
+   "country": "DZ",
+   "name": "El Abiodh Sidi Cheikh Province",
+   "qid": "Q136956700"
   },
   {
    "code": "EC-A",
@@ -13215,12 +13281,6 @@
    "qid": "Q16289"
   },
   {
-   "code": "IT-TO",
-   "country": "IT",
-   "name": "Metropolitan City of Turin",
-   "qid": "Q18288162"
-  },
-  {
    "code": "IT-TP",
    "country": "IT",
    "name": "Free Municipal Consortium of Trapani",
@@ -13751,7 +13811,7 @@
   {
    "code": "KE-04",
    "country": "KE",
-   "name": "Busia County",
+   "name": "Busia District",
    "qid": "Q1017519"
   },
   {
@@ -20165,7 +20225,7 @@
   {
    "code": "NO-03",
    "country": "NO",
-   "name": "NO-03",
+   "name": "Oslo",
    "qid": "Q585"
   },
   {
@@ -21563,7 +21623,7 @@
   {
    "code": "PL-04",
    "country": "PL",
-   "name": "Kuyavian-Pomeranian Voivodeship",
+   "name": "Kuyavian–Pomeranian Voivodeship",
    "qid": "Q54153"
   },
   {
@@ -21635,7 +21695,7 @@
   {
    "code": "PL-28",
    "country": "PL",
-   "name": "Warmian-Masurian Voivodeship",
+   "name": "Warmian–Masurian Voivodeship",
    "qid": "Q54184"
   },
   {

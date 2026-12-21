@@ -1038,6 +1038,17 @@ DZ-55,DZ,Touggourt Province,Q77103880
 DZ-56,DZ,Djanet Province,Q77101547
 DZ-57,DZ,El M'Ghair Province,Q77103173
 DZ-58,DZ,El Meniaa Province,Q76520264
+DZ-59,DZ,Aflou Province,Q136956694
+DZ-60,DZ,Barika Province,Q131588587
+DZ-61,DZ,El Kantara Province,Q136956697
+DZ-62,DZ,Bir El Ater Province,Q136956698
+DZ-63,DZ,El Aricha Province,Q139936248
+DZ-64,DZ,Ksar Chellala Province,Q136956695
+DZ-65,DZ,Aïn Oussera Province,Q136806466
+DZ-66,DZ,Messaad Province,Q131588980
+DZ-67,DZ,Ksar El Boukhari Province,Q136956696
+DZ-68,DZ,Bou Saâda Province,Q131925452
+DZ-69,DZ,El Abiodh Sidi Cheikh Province,Q136956700
 EC-A,EC,Azuay Province,Q220451
 EC-B,EC,Bolívar Province,Q261165
 EC-C,EC,Carchi Province,Q321729
@@ -2201,7 +2212,6 @@ IT-SV,IT,Province of Savona,Q16274
 IT-TA,IT,Province of Taranto,Q16283
 IT-TE,IT,Province of Teramo,Q16284
 IT-TN,IT,Trentino,Q16289
-IT-TO,IT,Metropolitan City of Turin,Q18288162
 IT-TP,IT,Free Municipal Consortium of Trapani,Q26160403
 IT-TR,IT,province of Terni,Q16286
 IT-TV,IT,Province of Treviso,Q16292
@@ -2290,7 +2300,7 @@ JP-47,JP,Okinawa Prefecture,Q766445
 KE-01,KE,Baringo County,Q808201
 KE-02,KE,Bomet County,Q891952
 KE-03,KE,Bungoma County,Q2928204
-KE-04,KE,Busia County,Q1017519
+KE-04,KE,Busia District,Q1017519
 KE-05,KE,Elgeyo-Marakwet County,Q15216433
 KE-06,KE,Embu County,Q1335242
 KE-07,KE,Garissa County,Q1494292
@@ -3359,7 +3369,7 @@ NL-SX,NL,Sint Maarten,Q26273
 NL-UT,NL,Utrecht,Q776
 NL-ZE,NL,Zeeland,Q705
 NL-ZH,NL,South Holland,Q694
-NO-03,NO,NO-03,Q585
+NO-03,NO,Oslo,Q585
 NO-11,NO,Rogaland,Q50624
 NO-15,NO,Møre og Romsdal,Q50627
 NO-18,NO,Nordland,Q50630
@@ -3592,7 +3602,7 @@ PK-KP,PK,Khyber Pakhtunkhwa,Q183314
 PK-PB,PK,Punjab,Q4478
 PK-SD,PK,Sindh,Q37211
 PL-02,PL,Lower Silesian Voivodeship,Q54150
-PL-04,PL,Kuyavian-Pomeranian Voivodeship,Q54153
+PL-04,PL,Kuyavian–Pomeranian Voivodeship,Q54153
 PL-06,PL,Lublin Voivodeship,Q54155
 PL-08,PL,Lubusz Voivodeship,Q54157
 PL-10,PL,Łódź Voivodeship,Q54158
@@ -3604,7 +3614,7 @@ PL-20,PL,Podlaskie Voivodeship,Q54177
 PL-22,PL,Pomeranian Voivodeship,Q54180
 PL-24,PL,Silesian Voivodeship,Q54181
 PL-26,PL,Świętokrzyskie Voivodeship,Q54183
-PL-28,PL,Warmian-Masurian Voivodeship,Q54184
+PL-28,PL,Warmian–Masurian Voivodeship,Q54184
 PL-30,PL,Greater Poland Voivodeship,Q54187
 PL-32,PL,West Pomeranian Voivodeship,Q54188
 PS-BTH,PS,Bethlehem Governorate,Q247037
